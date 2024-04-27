@@ -1,1 +1,1 @@
-XYBot微信机器人Wiki以迁移至 [https://henryxiaoyang.github.io/XYBot](https://henryxiaoyang.github.io/XYBot)
+XYBot微信机器人Wiki已迁移至 [https://henryxiaoyang.github.io/XYBot](https://henryxiaoyang.github.io/XYBot)
